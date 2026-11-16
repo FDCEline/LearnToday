@@ -1,0 +1,93 @@
+
+[
+  {
+    "id": 1,
+    "word": "Hesitant",
+    "pronunciation": "/ˈhez.ɪ.tənt/",
+    "partOfSpeech": "Adjective",
+    "level": "Intermediate",
+    "meaning": "Feeling unsure or nervous about doing something.",
+    "wordForms": [
+      {
+        "form": "Hesitate",
+        "type": "Verb",
+        "meaning": "To pause before doing or saying something because of uncertainty."
+      },
+      {
+        "form": "Hesitation",
+        "type": "Noun",
+        "meaning": "The act of pausing because you are unsure."
+      }
+    ],
+    "patterns": [
+      {
+        "pattern": "Hesitant to + base verb",
+        "explanation": "Use this when someone is unsure about doing an action.",
+        "example": "She was hesitant to accept the offer."
+      },
+      {
+        "pattern": "Hesitant about + noun or verb-ing",
+        "explanation": "Use this when someone feels uncertain about a situation or activity.",
+        "example": "I'm hesitant about making a big decision."
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "I was hesitant to apply for the job because I lacked experience.",
+        "context": "Expressing uncertainty about taking an opportunity."
+      },
+      {
+        "sentence": "Don't be hesitant to ask questions.",
+        "context": "Encouraging someone to speak up."
+      },
+      {
+        "sentence": "He seemed hesitant when I asked for his opinion.",
+        "context": "Describing someone's uncertain reaction."
+      }
+    ],
+    "commonExpressions": [
+      {
+        "expression": "A little hesitant",
+        "meaning": "Slightly unsure about something.",
+        "example": "I was a little hesitant at first."
+      },
+      {
+        "expression": "Without hesitation",
+        "meaning": "Immediately, without stopping to think.",
+        "example": "She accepted the invitation without hesitation."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "incorrect": "She was hesitant accepting the offer.",
+        "correct": "She was hesitant to accept the offer.",
+        "explanation": "Use 'hesitant to + base verb' for this sentence pattern."
+      }
+    ],
+    "questions": [
+      {
+        "question": "I was hesitant _____ my opinion during the meeting.",
+        "choices": [
+          "sharing",
+          "to share",
+          "shared",
+          "share"
+        ],
+        "answer": "to share",
+        "explanation": "Use 'hesitant to + base verb'. The correct form is 'to share'."
+      },
+      {
+        "question": "Which sentence uses 'hesitant' correctly?",
+        "choices": [
+          "I hesitant to go there.",
+          "I was hesitant to go there.",
+          "I was hesitant go there.",
+          "I hesitantly to go there."
+        ],
+        "answer": "I was hesitant to go there.",
+        "explanation": "Hesitant is an adjective, so it needs a linking verb such as 'was' in this sentence."
+      }
+    ]
+  }
+]
+

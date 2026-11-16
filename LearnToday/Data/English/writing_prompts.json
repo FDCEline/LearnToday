@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Tell Me About Yourself",
+    "prompt": "Tell me about yourself.\n\nInclude your work experience, technical skills, and the kind of role you are looking for.",
+    "suggestedLength": "100–150 words"
+  },
+  {
+    "title": "Describe a Challenge",
+    "prompt": "Describe a challenging situation you encountered at work or school.\n\nExplain what happened, how you handled it, and what you learned from the experience.",
+    "suggestedLength": "100–150 words"
+  },
+  {
+    "title": "A Skill I Want to Improve",
+    "prompt": "What is one skill you would like to improve?\n\nExplain why it matters to you, how it could help your career, and what steps you can take to develop it.",
+    "suggestedLength": "100–150 words"
+  },
+  {
+    "title": "Explain Something Technical",
+    "prompt": "Choose a technical concept you understand well and explain it to someone with no technical background.\n\nUse simple language and provide an example to make your explanation easier to understand.",
+    "suggestedLength": "100–150 words"
+  },
+  {
+    "title": "A Project I'm Proud Of",
+    "prompt": "Write about a project you are proud of.\n\nDescribe its purpose, your responsibilities, the challenges you faced, and what made the result meaningful to you.",
+    "suggestedLength": "100–150 words"
+  },
+  {
+    "title": "My Ideal Work Environment",
+    "prompt": "Describe your ideal work environment.\n\nConsider the team, communication style, management, and working conditions that help you do your best work.",
+    "suggestedLength": "100–150 words"
+  },
+  {
+    "title": "When Things Don't Go as Planned",
+    "prompt": "Write about a time when something did not go according to plan.\n\nExplain how you responded, what decisions you made, and what you would do differently next time.",
+    "suggestedLength": "100–150 words"
+  },
+  {
+    "title": "Technology and Everyday Life",
+    "prompt": "How has technology changed the way people live or work?\n\nDiscuss one positive effect and one possible drawback. Support your ideas with examples.",
+    "suggestedLength": "150–200 words"
+  },
+  {
+    "title": "Where I See Myself in Five Years",
+    "prompt": "Imagine where you would like to be professionally five years from now.\n\nDescribe the skills, experiences, and goals you hope to achieve along the way.",
+    "suggestedLength": "100–150 words"
+  },
+  {
+    "title": "An Opinion Worth Sharing",
+    "prompt": "Choose a topic you have a strong opinion about.\n\nState your position, explain your reasons, and consider what someone with an opposing view might say.",
+    "suggestedLength": "150–200 words"
+  }
+]

@@ -1,0 +1,29 @@
+
+[
+  {
+    "question": "I have experience ___ developing iOS applications.",
+    "answer": "in",
+    "explanation": "We use 'in' when referring to experience in a field or activity."
+  },
+  {
+    "question": "I worked ___ a project using SwiftUI.",
+    "answer": "on",
+    "explanation": "We say 'work on a project'."
+  },
+  {
+    "question": "The developers submitted ___ updates.",
+    "answer": "their",
+    "explanation": "'Their' indicates that something belongs to them."
+  },
+  {
+    "question": "The application stores ___ data locally.",
+    "answer": "its",
+    "explanation": "'Its' shows possession for a thing or application."
+  },
+  {
+    "question": "I collaborated ___ other developers.",
+    "answer": "with",
+    "explanation": "We say 'collaborate with someone'."
+  }
+]
+

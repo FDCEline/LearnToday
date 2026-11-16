@@ -1,0 +1,148 @@
+
+[
+  {
+    "title": "Variables and Constants",
+    "subtitle": "Understand var and let",
+    "icon": "shippingbox",
+    "lesson": "Variables store values that can change, while constants store values that cannot be changed after initialization.",
+    "example": "var name = \"Eline\"\nname = \"Bernice\"\n\nlet age = 25",
+    "questions": [
+      {
+        "question": "Which keyword declares a variable whose value can change?",
+        "answer": "var",
+        "explanation": "The var keyword creates a variable. Its value can be updated after initialization."
+      },
+      {
+        "question": "Which keyword declares a constant?",
+        "answer": "let",
+        "explanation": "The let keyword creates a constant. Once initialized, its value cannot be changed."
+      },
+      {
+        "question": "What happens if you try to change a constant?",
+        "answer": "Compile-time error",
+        "explanation": "Swift prevents constants declared with let from being reassigned."
+      }
+    ]
+  },
+  {
+    "title": "Data Types",
+    "subtitle": "Learn Swift's basic data types",
+    "icon": "textformat",
+    "lesson": "Swift uses data types to identify what kind of value a variable or constant stores.",
+    "example": "let name: String = \"Swift\"\nlet age: Int = 5\nlet price: Double = 99.99\nlet isAvailable: Bool = true",
+    "questions": [
+      {
+        "question": "Which data type is used for text?",
+        "answer": "String",
+        "explanation": "String represents a sequence of characters, such as names and sentences."
+      },
+      {
+        "question": "Which data type is commonly used for whole numbers?",
+        "answer": "Int",
+        "explanation": "Int represents integer values without decimal places."
+      },
+      {
+        "question": "Which data type represents true or false?",
+        "answer": "Bool",
+        "explanation": "Bool is a Boolean type that stores either true or false."
+      }
+    ]
+  },
+  {
+    "title": "Control Flow",
+    "subtitle": "If-Else, Switch, and Loops",
+    "icon": "arrow.triangle.branch",
+    "lesson": "Control flow determines which code executes and how many times a block of code runs.",
+    "example": "let score = 90\n\nif score >= 75 {\n    print(\"Passed\")\n} else {\n    print(\"Failed\")\n}",
+    "questions": [
+      {
+        "question": "Which statement executes code based on a condition?",
+        "answer": "if",
+        "explanation": "An if statement checks a condition and executes its code when the condition is true."
+      },
+      {
+        "question": "Which statement is useful when checking multiple possible values?",
+        "answer": "switch",
+        "explanation": "A switch statement compares a value against multiple possible cases."
+      },
+      {
+        "question": "Which loop is commonly used to iterate through an array?",
+        "answer": "for-in",
+        "explanation": "A for-in loop goes through each element in a sequence, such as an array."
+      }
+    ]
+  },
+  {
+    "title": "Functions",
+    "subtitle": "Parameters and return values",
+    "icon": "function",
+    "lesson": "Functions are reusable blocks of code that perform a specific task. They can accept parameters and return values.",
+    "example": "func greet(name: String) -> String {\n    return \"Hello, \\(name)!\"\n}\n\nprint(greet(name: \"Eline\"))",
+    "questions": [
+      {
+        "question": "Which keyword is used to declare a function in Swift?",
+        "answer": "func",
+        "explanation": "The func keyword is used to define a function in Swift."
+      },
+      {
+        "question": "What do we call values passed into a function?",
+        "answer": "Arguments",
+        "explanation": "Arguments are the actual values supplied when calling a function. Parameters are the variables that receive them."
+      },
+      {
+        "question": "Which symbol specifies a function's return type?",
+        "answer": "->",
+        "explanation": "The arrow operator (->) separates the function parameters from its return type."
+      }
+    ]
+  },
+  {
+    "title": "Collections",
+    "subtitle": "Arrays, Dictionaries, and Sets",
+    "icon": "square.stack.3d.up",
+    "lesson": "Collections store multiple values together. Arrays maintain order, dictionaries store key-value pairs, and sets store unique values.",
+    "example": "let numbers = [1, 2, 3]\n\nlet user = [\n    \"name\": \"Eline\",\n    \"role\": \"Developer\"\n]\n\nlet uniqueNumbers: Set = [1, 2, 3]",
+    "questions": [
+      {
+        "question": "Which collection stores values in an ordered list?",
+        "answer": "Array",
+        "explanation": "An Array stores elements in order and allows access through their index."
+      },
+      {
+        "question": "Which collection stores key-value pairs?",
+        "answer": "Dictionary",
+        "explanation": "A Dictionary stores values associated with unique keys."
+      },
+      {
+        "question": "Which collection stores unique values?",
+        "answer": "Set",
+        "explanation": "A Set stores unique elements and does not maintain a specific order."
+      }
+    ]
+  },
+  {
+    "title": "SwiftUI Basics",
+    "subtitle": "Views, State, and Binding",
+    "icon": "rectangle.on.rectangle",
+    "lesson": "SwiftUI is a declarative framework for building user interfaces. Views describe what the interface should look like, while state manages changing data.",
+    "example": "struct ContentView: View {\n    @State private var count = 0\n\n    var body: some View {\n        Button(\"Count: \\(count)\") {\n            count += 1\n        }\n    }\n}",
+    "questions": [
+      {
+        "question": "Which protocol must a custom SwiftUI view conform to?",
+        "answer": "View",
+        "explanation": "The View protocol defines a piece of user interface in SwiftUI."
+      },
+      {
+        "question": "Which property wrapper manages local, mutable view state?",
+        "answer": "@State",
+        "explanation": "@State allows a SwiftUI view to store and update its own state."
+      },
+      {
+        "question": "Which property wrapper creates a connection to a value owned elsewhere?",
+        "answer": "@Binding",
+        "explanation": "@Binding creates a two-way connection to a value managed by another source of truth."
+      }
+    ]
+  }
+]
+
