@@ -1,0 +1,34 @@
+
+[
+  {
+    "word": "Protocol",
+    "meaning": "A blueprint that defines requirements a type can adopt.",
+    "example": "View is a protocol in SwiftUI.",
+    "usage": "A struct can conform to a protocol."
+  },
+  {
+    "word": "Conform",
+    "meaning": "To adopt and implement a protocol's requirements.",
+    "example": "ContentView conforms to the View protocol.",
+    "usage": "My custom type conforms to Codable."
+  },
+  {
+    "word": "Struct",
+    "meaning": "A value type used to group related data and behavior.",
+    "example": "ContentView is a struct.",
+    "usage": "I created a struct to represent a user."
+  },
+  {
+    "word": "Closure",
+    "meaning": "A self-contained block of functionality that can be passed around.",
+    "example": "The button action uses a closure.",
+    "usage": "I passed a closure as a completion handler."
+  },
+  {
+    "word": "Inheritance",
+    "meaning": "A class can inherit properties and methods from another class.",
+    "example": "A subclass inherits behavior from its superclass.",
+    "usage": "Inheritance allows a class to reuse existing behavior."
+  }
+]
+
