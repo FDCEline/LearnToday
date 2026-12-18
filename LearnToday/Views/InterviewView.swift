@@ -184,7 +184,8 @@ struct InterviewView: View {
             .background(Color.clear)
             .tint(LearnTodayTheme.green)
             .onChange(of: answer) {
-                savedAnswers[question.id] = answer
+                guard let id = currentQuestion?.id else { return }
+                savedAnswers[id] = answer
                 saveAnswers()
             }
 
