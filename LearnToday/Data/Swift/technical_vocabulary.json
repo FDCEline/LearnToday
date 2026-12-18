@@ -1,4 +1,3 @@
-
 [
   {
     "word": "Protocol",
@@ -29,6 +28,47 @@
     "meaning": "A class can inherit properties and methods from another class.",
     "example": "A subclass inherits behavior from its superclass.",
     "usage": "Inheritance allows a class to reuse existing behavior."
+  },
+  {
+    "word": "Optional",
+    "meaning": "A type that holds either a value or nil, meaning no value.",
+    "example": "var nickname: String? = nil",
+    "usage": "I unwrap the optional with if let before using it."
+  },
+  {
+    "word": "Enum",
+    "meaning": "A type that defines a fixed group of related values, called cases.",
+    "example": "enum LoadingState { case idle, loading, loaded, failed }",
+    "usage": "I used an enum to model every state of the screen."
+  },
+  {
+    "word": "Extension",
+    "meaning": "A way to add new functionality to an existing type without changing its original code.",
+    "example": "extension Date { var isToday: Bool { Calendar.current.isDateInToday(self) } }",
+    "usage": "I added an extension to keep helper methods out of the main type."
+  },
+  {
+    "word": "Generic",
+    "meaning": "Code that works with any type that meets its requirements, instead of one specific type.",
+    "example": "func load<T: Decodable>(_ type: T.Type) throws -> T",
+    "usage": "I wrote one generic loader instead of a separate loader for each model."
+  },
+  {
+    "word": "Async/await",
+    "meaning": "Swift syntax for writing asynchronous code that reads like normal, step-by-step code.",
+    "example": "let user = try await api.fetchUser()",
+    "usage": "I replaced the completion handlers with async/await to make the code easier to read."
+  },
+  {
+    "word": "Property wrapper",
+    "meaning": "A type that adds shared behavior to how a property stores or reads its value.",
+    "example": "@State, @Binding and @AppStorage are property wrappers.",
+    "usage": "I used @AppStorage to save the user's appearance setting."
+  },
+  {
+    "word": "Dependency injection",
+    "meaning": "Passing an object the things it needs, instead of letting it create them itself.",
+    "example": "init(service: NetworkService) { self.service = service }",
+    "usage": "Dependency injection let me replace the real API with a mock in tests."
   }
 ]
-

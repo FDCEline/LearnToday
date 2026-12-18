@@ -14,6 +14,7 @@ struct ContentView: View {
     @AppStorage("appAppearance") private var appAppearance = "System"
     @State private var showAppearanceSettings = false
     @State private var featuredTerm: TechnicalVocabularyTerm?
+    @Environment(\.scenePhase) private var scenePhase
 
     private var selectedColorScheme: ColorScheme? {
         switch appAppearance {
@@ -138,11 +139,24 @@ struct ContentView: View {
                 .presentationDetents([.medium])
             }
             .task {
-                let terms = TechnicalVocabularyLoader.load()
-                featuredTerm = terms.first
+                refreshFeaturedTerm()
+            }
+            .onChange(of: scenePhase) {
+                // Pick up the new day's term when the app comes back
+                // to the foreground after midnight.
+                if scenePhase == .active {
+                    refreshFeaturedTerm()
+                }
             }
         }
         .preferredColorScheme(selectedColorScheme)
+    }
+
+    // MARK: - Term of the Day
+
+    private func refreshFeaturedTerm() {
+        let terms = TechnicalVocabularyLoader.load()
+        featuredTerm = TechnicalVocabularyLoader.termOfTheDay(from: terms)
     }
 
     // MARK: - Learning Row
